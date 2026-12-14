@@ -1,0 +1,464 @@
+(base) PS C:\Windows\system32> cd C:\Users\cleve\MAXIMOVTPIISRSII\rating
+(base) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> conda create -n tplab1maximov-env python=3.10
+3 channel Terms of Service accepted
+Retrieving notices: done
+Channels:
+ - defaults
+Platform: win-64
+Collecting package metadata (repodata.json): done
+Solving environment: done
+
+
+==> WARNING: A newer version of conda exists. <==
+    current version: 26.5.3
+    latest version: 26.10.0
+
+Please update conda by running
+
+    $ conda self update
+
+
+
+## Package Plan ##
+
+  environment location: C:\ProgramData\anaconda3\envs\tplab1maximov-env
+
+  added / updated specs:
+    - python=3.10
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    bzip2-1.0.8                |       h2bbff1b_6          90 KB
+    ca-certificates-2026.11.5  |       h382c6e5_0         113 KB
+    libexpat-2.10.0            |       hd7fb8db_0         133 KB
+    libffi-3.4.8               |       h42d73b9_3         118 KB
+    libzlib-1.3.2              |       h1c6eee0_0          63 KB
+    openssl-3.5.9              |       hbb43b14_0         8.9 MB
+    packaging-26.3             |  py310haa95532_0         326 KB
+    pip-26.2.2                 |     pyhc872135_0         1.1 MB
+    python-3.10.22             |       hb00fc5c_1        14.8 MB
+    setuptools-84.2.1          |  py310haa95532_0         1.0 MB
+    sqlite-3.54.1              |       hee5a0db_0         967 KB
+    tk-8.6.15                  |       hf199647_0         3.5 MB
+    tzdata-2026c               |       he532380_0         117 KB
+    ucrt-10.0.22621.0          |       haa95532_0         620 KB
+    vc-14.3                    |      h2df5915_12          16 KB
+    vc14_runtime-14.44.35208   |      h4927774_12         664 KB
+    vs2015_runtime-14.44.35208 |      ha6b5a95_12          16 KB
+    wheel-0.48.0               |  py310haa95532_0          83 KB
+    xz-5.8.4                   |       hb851c79_0         267 KB
+    zlib-1.3.2                 |       h1c6eee0_0         828 KB
+    ------------------------------------------------------------
+                                           Total:        33.7 MB
+
+The following NEW packages will be INSTALLED:
+
+  bzip2              pkgs/main/win-64::bzip2-1.0.8-h2bbff1b_6
+  ca-certificates    pkgs/main/noarch::ca-certificates-2026.11.5-h382c6e5_0
+  libexpat           pkgs/main/win-64::libexpat-2.10.0-hd7fb8db_0
+  libffi             pkgs/main/win-64::libffi-3.4.8-h42d73b9_3
+  libzlib            pkgs/main/win-64::libzlib-1.3.2-h1c6eee0_0
+  openssl            pkgs/main/win-64::openssl-3.5.9-hbb43b14_0
+  packaging          pkgs/main/win-64::packaging-26.3-py310haa95532_0
+  pip                pkgs/main/noarch::pip-26.2.2-pyhc872135_0
+  python             pkgs/main/win-64::python-3.10.22-hb00fc5c_1
+  setuptools         pkgs/main/win-64::setuptools-84.2.1-py310haa95532_0
+  sqlite             pkgs/main/win-64::sqlite-3.54.1-hee5a0db_0
+  tk                 pkgs/main/win-64::tk-8.6.15-hf199647_0
+  tzdata             pkgs/main/noarch::tzdata-2026c-he532380_0
+  ucrt               pkgs/main/win-64::ucrt-10.0.22621.0-haa95532_0
+  vc                 pkgs/main/win-64::vc-14.3-h2df5915_12
+  vc14_runtime       pkgs/main/win-64::vc14_runtime-14.44.35208-h4927774_12
+  vs2015_runtime     pkgs/main/win-64::vs2015_runtime-14.44.35208-ha6b5a95_12
+  wheel              pkgs/main/win-64::wheel-0.48.0-py310haa95532_0
+  xz                 pkgs/main/win-64::xz-5.8.4-hb851c79_0
+  zlib               pkgs/main/win-64::zlib-1.3.2-h1c6eee0_0
+
+
+Proceed ([y]/n)? y
+
+
+Downloading and Extracting Packages:
+
+Preparing transaction: done
+Verifying transaction: done
+Executing transaction: done
+#
+# To activate this environment, use
+#
+#     $ conda activate tplab1maximov-env
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+
+
+Channel "defaults" has the following notices:
+  [warning] -- Wed Sep 30 00:00:00 2026
+  Anaconda will stop building new Python 3.10 packages on the main channel after October 31, 2026. Existing Python 3.10 packages will stay available but will no longer get new builds or security fixes. We recommend upgrading to Python 3.11 or later. Details: https://www.anaconda.com/docs/reference/policies-practices/python-version-support?utm_source=channel_notices
+
+  [info] -- Thu Aug  6 00:00:00 2026
+  main-x (Anaconda's new authenticated channel) is now generally available, with thousands of additional packages from our secure supply chain. Get started at: https://anaconda.com/docs/getting-started/main-x?utm_source=channel_notices
+
+WARNING conda.conda_pypi.main:notify_externally_managed_future(156):
+  Did you know? You can install many PyPI packages with conda
+  using the conda-pypi beta. Get started:
+    https://docs.conda.io/projects/conda/en/stable/new-features.html
+
+(base) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> conda activate tplab1maximov-env
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> pip install -r requirements.txt
+Collecting pytest (from -r requirements.txt (line 1))
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting pycodestyle (from -r requirements.txt (line 2))
+  Downloading pycodestyle-2.15.0-py2.py3-none-any.whl.metadata (4.5 kB)
+Collecting colorama>=0.4 (from pytest->-r requirements.txt (line 1))
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting exceptiongroup>=1 (from pytest->-r requirements.txt (line 1))
+  Downloading exceptiongroup-1.3.2-py3-none-any.whl.metadata (7.1 kB)
+Collecting iniconfig>=2 (from pytest->-r requirements.txt (line 1))
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Requirement already satisfied: packaging>=24 in c:\programdata\anaconda3\envs\tplab1maximov-env\lib\site-packages (from pytest->-r requirements.txt (line 1)) (26.3)
+Collecting pluggy<2,>=1.6 (from pytest->-r requirements.txt (line 1))
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest->-r requirements.txt (line 1))
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting tomli>=2 (from pytest->-r requirements.txt (line 1))
+  Downloading tomli-2.5.0-py3-none-any.whl.metadata (10 kB)
+Collecting typing-extensions>=4.6.0 (from exceptiongroup>=1->pytest->-r requirements.txt (line 1))
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading pycodestyle-2.15.0-py2.py3-none-any.whl (31 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading exceptiongroup-1.3.2-py3-none-any.whl (16 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ---------------------------------------- 1.3/1.3 MB 5.7 MB/s  0:00:00
+Downloading tomli-2.5.0-py3-none-any.whl (14 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Installing collected packages: typing-extensions, tomli, pygments, pycodestyle, pluggy, iniconfig, colorama, exceptiongroup, pytest
+Successfully installed colorama-0.4.6 exceptiongroup-1.3.2 iniconfig-2.3.1 pluggy-1.7.0 pycodestyle-2.15.0 pygments-2.21.0 pytest-9.2.0 tomli-2.5.0 typing-extensions-4.16.0
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> pycodestyle.exe src test
+src\CalcRating.py:9:1: W191 indentation contains tabs
+src\CalcRating.py:10:1: W191 indentation contains tabs
+src\CalcRating.py:11:1: W191 indentation contains tabs
+src\CalcRating.py:13:1: W191 indentation contains tabs
+src\CalcRating.py:14:1: W191 indentation contains tabs
+src\CalcRating.py:15:1: W191 indentation contains tabs
+src\CalcRating.py:16:1: W191 indentation contains tabs
+src\CalcRating.py:17:1: W191 indentation contains tabs
+src\CalcRating.py:18:1: W191 indentation contains tabs
+src\CalcRating.py:19:1: W191 indentation contains tabs
+src\CalcRating.py:19:21: W292 no newline at end of file
+src\DataReader.py:8:1: W191 indentation contains tabs
+src\DataReader.py:9:1: W191 indentation contains tabs
+src\DataReader.py:10:1: W191 indentation contains tabs
+src\TextDataReader.py:8:1: W191 indentation contains tabs
+src\TextDataReader.py:9:1: W191 indentation contains tabs
+src\TextDataReader.py:10:1: W191 indentation contains tabs
+src\TextDataReader.py:12:1: W191 indentation contains tabs
+src\TextDataReader.py:13:1: W191 indentation contains tabs
+src\TextDataReader.py:14:1: W191 indentation contains tabs
+src\TextDataReader.py:15:1: W191 indentation contains tabs
+src\TextDataReader.py:16:1: W191 indentation contains tabs
+src\TextDataReader.py:17:1: W191 indentation contains tabs
+src\TextDataReader.py:18:1: W191 indentation contains tabs
+src\TextDataReader.py:19:1: W191 indentation contains tabs
+src\TextDataReader.py:20:1: W191 indentation contains tabs
+src\TextDataReader.py:21:1: W191 indentation contains tabs
+src\Types.py:2:44: W292 no newline at end of file
+src\main.py:10:1: W191 indentation contains tabs
+src\main.py:11:1: W191 indentation contains tabs
+src\main.py:11:80: E501 line too long (89 > 79 characters)
+src\main.py:12:1: W191 indentation contains tabs
+src\main.py:13:1: W191 indentation contains tabs
+src\main.py:17:1: W191 indentation contains tabs
+src\main.py:19:1: W191 indentation contains tabs
+src\main.py:20:1: W191 indentation contains tabs
+src\main.py:21:1: W191 indentation contains tabs
+src\main.py:23:1: W191 indentation contains tabs
+src\main.py:24:1: W191 indentation contains tabs
+src\main.py:28:1: W191 indentation contains tabs
+test\test_CalcRating.py:11:1: W191 indentation contains tabs
+test\test_CalcRating.py:12:1: W191 indentation contains tabs
+test\test_CalcRating.py:13:1: W191 indentation contains tabs
+test\test_CalcRating.py:14:1: W191 indentation contains tabs
+test\test_CalcRating.py:15:1: W191 indentation contains tabs
+test\test_CalcRating.py:16:1: W191 indentation contains tabs
+test\test_CalcRating.py:17:1: W191 indentation contains tabs
+test\test_CalcRating.py:18:1: W191 indentation contains tabs
+test\test_CalcRating.py:19:1: W191 indentation contains tabs
+test\test_CalcRating.py:21:1: W191 indentation contains tabs
+test\test_CalcRating.py:22:1: W191 indentation contains tabs
+test\test_CalcRating.py:23:1: W191 indentation contains tabs
+test\test_CalcRating.py:24:1: W191 indentation contains tabs
+test\test_CalcRating.py:25:1: W191 indentation contains tabs
+test\test_CalcRating.py:26:1: W191 indentation contains tabs
+test\test_CalcRating.py:27:1: W191 indentation contains tabs
+test\test_CalcRating.py:28:1: W191 indentation contains tabs
+test\test_CalcRating.py:30:1: W191 indentation contains tabs
+test\test_CalcRating.py:31:1: W191 indentation contains tabs
+test\test_CalcRating.py:32:1: W191 indentation contains tabs
+test\test_CalcRating.py:33:1: W191 indentation contains tabs
+test\test_CalcRating.py:35:1: W191 indentation contains tabs
+test\test_CalcRating.py:37:1: W191 indentation contains tabs
+test\test_CalcRating.py:39:1: E305 expected 2 blank lines after class or function definition, found 1
+test\test_CalcRating.py:41:1: W191 indentation contains tabs
+test\test_CalcRating.py:41:3: E117 over-indented
+test\test_CalcRating.py:42:1: W191 indentation contains tabs
+test\test_CalcRating.py:44:2: E901 IndentationError: unindent does not match any outer indentation level
+test\test_TextDataReader.py:9:1: W191 indentation contains tabs
+test\test_TextDataReader.py:10:1: W191 indentation contains tabs
+test\test_TextDataReader.py:11:1: W191 indentation contains tabs
+test\test_TextDataReader.py:11:80: E501 line too long (151 > 79 characters)
+test\test_TextDataReader.py:13:1: W191 indentation contains tabs
+test\test_TextDataReader.py:14:1: W191 indentation contains tabs
+test\test_TextDataReader.py:15:1: W191 indentation contains tabs
+test\test_TextDataReader.py:16:1: W191 indentation contains tabs
+test\test_TextDataReader.py:17:1: W191 indentation contains tabs
+test\test_TextDataReader.py:18:1: W191 indentation contains tabs
+test\test_TextDataReader.py:19:1: W191 indentation contains tabs
+test\test_TextDataReader.py:20:1: W191 indentation contains tabs
+test\test_TextDataReader.py:21:1: W191 indentation contains tabs
+test\test_TextDataReader.py:23:1: W191 indentation contains tabs
+test\test_TextDataReader.py:24:1: W191 indentation contains tabs
+test\test_TextDataReader.py:24:80: E501 line too long (106 > 79 characters)
+test\test_TextDataReader.py:25:1: W191 indentation contains tabs
+test\test_TextDataReader.py:26:1: W191 indentation contains tabs
+test\test_TextDataReader.py:27:1: W191 indentation contains tabs
+test\test_TextDataReader.py:29:1: W191 indentation contains tabs
+test\test_TextDataReader.py:30:1: W191 indentation contains tabs
+test\test_TextDataReader.py:31:1: W191 indentation contains tabs
+test\test_TextDataReader.py:31:46: W292 no newline at end of file
+test\test_main.py:8:1: W191 indentation contains tabs
+test\test_main.py:13:1: W191 indentation contains tabs
+test\test_main.py:16:80: E501 line too long (98 > 79 characters)
+test\test_main.py:17:1: W191 indentation contains tabs
+test\test_main.py:18:1: W191 indentation contains tabs
+test\test_main.py:21:80: E501 line too long (92 > 79 characters)
+test\test_main.py:22:1: W191 indentation contains tabs
+test\test_main.py:22:37: E701 multiple statements on one line (colon)
+test\test_main.py:22:80: E501 line too long (93 > 79 characters)
+test\test_main.py:23:1: W191 indentation contains tabs
+test\test_main.py:23:29: W292 no newline at end of file
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> pycodestyle.exe src test
+src\DataReader.py:9:9: E113 unexpected indentation
+src\DataReader.py:10:9: E112 expected an indented block
+src\TextDataReader.py:20:80: E501 line too long (86 > 79 characters)
+src\main.py:19:1: W293 blank line contains whitespace
+src\main.py:23:1: W293 blank line contains whitespace
+test\test_CalcRating.py:39:1: E305 expected 2 blank lines after class or function definition, found 0
+test\test_CalcRating.py:41:9: E117 over-indented
+test\test_CalcRating.py:44:5: E901 IndentationError: unindent does not match any outer indentation level
+test\test_TextDataReader.py:36:52: W292 no newline at end of file
+test\test_main.py:26:32: W292 no newline at end of file
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> pycodestyle.exe src test
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> $env:PYTHONPATH = "./:./src"
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> pytest.exe test
+=============================================== test session starts ================================================
+platform win32 -- Python 3.10.22, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\cleve\MAXIMOVTPIISRSII\rating
+collected 0 items / 3 errors
+
+====================================================== ERRORS ======================================================
+_____________________________________ ERROR collecting test/test_CalcRating.py _____________________________________
+ImportError while importing test module 'C:\Users\cleve\MAXIMOVTPIISRSII\rating\test\test_CalcRating.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\ProgramData\anaconda3\envs\tplab1maximov-env\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test\test_CalcRating.py:2: in <module>
+    from src.Types import DataType
+E   ModuleNotFoundError: No module named 'src'
+___________________________________ ERROR collecting test/test_TextDataReader.py ___________________________________
+ImportError while importing test module 'C:\Users\cleve\MAXIMOVTPIISRSII\rating\test\test_TextDataReader.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\ProgramData\anaconda3\envs\tplab1maximov-env\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test\test_TextDataReader.py:3: in <module>
+    from src.Types import DataType
+E   ModuleNotFoundError: No module named 'src'
+________________________________________ ERROR collecting test/test_main.py ________________________________________
+ImportError while importing test module 'C:\Users\cleve\MAXIMOVTPIISRSII\rating\test\test_main.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\ProgramData\anaconda3\envs\tplab1maximov-env\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test\test_main.py:2: in <module>
+    from src.main import get_path_from_arguments
+E   ModuleNotFoundError: No module named 'src'
+============================================= short test summary info ==============================================
+ERROR test/test_CalcRating.py
+ERROR test/test_TextDataReader.py
+ERROR test/test_main.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 3 errors during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+================================================ 3 errors in 0.34s =================================================
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> pytest.exe test
+=============================================== test session starts ================================================
+platform win32 -- Python 3.10.22, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\cleve\MAXIMOVTPIISRSII\rating
+configfile: pytest.ini
+collected 0 items / 3 errors
+
+====================================================== ERRORS ======================================================
+_____________________________________ ERROR collecting test/test_CalcRating.py _____________________________________
+ImportError while importing test module 'C:\Users\cleve\MAXIMOVTPIISRSII\rating\test\test_CalcRating.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\ProgramData\anaconda3\envs\tplab1maximov-env\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test\test_CalcRating.py:3: in <module>
+    from src.CalcRating import CalcRating
+src\CalcRating.py:2: in <module>
+    from Types import DataType
+E   ModuleNotFoundError: No module named 'Types'
+___________________________________ ERROR collecting test/test_TextDataReader.py ___________________________________
+ImportError while importing test module 'C:\Users\cleve\MAXIMOVTPIISRSII\rating\test\test_TextDataReader.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\ProgramData\anaconda3\envs\tplab1maximov-env\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test\test_TextDataReader.py:4: in <module>
+    from src.TextDataReader import TextDataReader
+src\TextDataReader.py:2: in <module>
+    from Types import DataType
+E   ModuleNotFoundError: No module named 'Types'
+________________________________________ ERROR collecting test/test_main.py ________________________________________
+ImportError while importing test module 'C:\Users\cleve\MAXIMOVTPIISRSII\rating\test\test_main.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\ProgramData\anaconda3\envs\tplab1maximov-env\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test\test_main.py:2: in <module>
+    from src.main import get_path_from_arguments
+src\main.py:5: in <module>
+    from CalcRating import CalcRating
+E   ModuleNotFoundError: No module named 'CalcRating'
+============================================= short test summary info ==============================================
+ERROR test/test_CalcRating.py
+ERROR test/test_TextDataReader.py
+ERROR test/test_main.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 3 errors during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+================================================ 3 errors in 0.34s =================================================
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> pytest.exe test
+=============================================== test session starts ================================================
+platform win32 -- Python 3.10.22, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\cleve\MAXIMOVTPIISRSII\rating
+configfile: pytest.ini
+collected 5 items
+
+test\test_CalcRating.py ..                                                                                    [ 40%]
+test\test_TextDataReader.py .                                                                                 [ 60%]
+test\test_main.py ..                                                                                          [100%]
+
+================================================ 5 passed in 0.15s =================================================
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> python.exe .\src\main.py -p .\data\data.txt
+Traceback (most recent call last):
+  File "C:\Users\cleve\MAXIMOVTPIISRSII\rating\src\main.py", line 5, in <module>
+    from src.CalcRating import CalcRating
+ModuleNotFoundError: No module named 'src'
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> pytest.exe test
+=============================================== test session starts ================================================
+platform win32 -- Python 3.10.22, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\cleve\MAXIMOVTPIISRSII\rating
+configfile: pytest.ini
+collected 5 items
+
+test\test_CalcRating.py ..                                                                                    [ 40%]
+test\test_TextDataReader.py .                                                                                 [ 60%]
+test\test_main.py ..                                                                                          [100%]
+
+================================================ 5 passed in 0.07s =================================================
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> python.exe .\src\main.py -p .\data\data.txt
+Traceback (most recent call last):
+  File "C:\Users\cleve\MAXIMOVTPIISRSII\rating\src\main.py", line 5, in <module>
+    from src.CalcRating import CalcRating
+ModuleNotFoundError: No module named 'src'
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> python -m src.main -p .\data\data.txt
+Students:  {'Иванов Иван Иванович': [], 'математика:80': [], 'программирование:90': [], 'литература:76': [], 'Петров Петр Петрович': [], 'математика:100': [], 'социология:90': [], 'химия:61': []}
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\tplab1maximov-env\lib\runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "C:\ProgramData\anaconda3\envs\tplab1maximov-env\lib\runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "C:\Users\cleve\MAXIMOVTPIISRSII\rating\src\main.py", line 29, in <module>
+    main()
+  File "C:\Users\cleve\MAXIMOVTPIISRSII\rating\src\main.py", line 24, in main
+    rating = CalcRating(students).calc()
+  File "C:\Users\cleve\MAXIMOVTPIISRSII\rating\src\CalcRating.py", line 18, in calc
+    self.rating[key] /= len(self.data[key])
+ZeroDivisionError: float division by zero
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> python -m src.main -p .\data\data.txt
+Students:  {'Иванов Иван Иванович': [('математика', 80), ('программирование', 90), ('литература', 76)], 'Петров Петр Петрович': [('математика', 100), ('социология', 90), ('химия', 61)]}
+Rating:  {'Иванов Иван Иванович': 82.0, 'Петров Петр Петрович': 83.66666666666667}
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> pycodestyle.exe src test
+src\XmlDataReader.py:37:65: W292 no newline at end of file
+test\test_XmlDataReader.py:53:52: W292 no newline at end of file
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> pycodestyle.exe src test
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> pytest.exe test
+=============================================== test session starts ================================================
+platform win32 -- Python 3.10.22, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\cleve\MAXIMOVTPIISRSII\rating
+configfile: pytest.ini
+collected 6 items
+
+test\test_CalcRating.py ..                                                                                    [ 33%]
+test\test_TextDataReader.py .                                                                                 [ 50%]
+test\test_XmlDataReader.py .                                                                                  [ 66%]
+test\test_main.py ..                                                                                          [100%]
+
+================================================ 6 passed in 0.08s =================================================
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> pycodestyle.exe src test
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> pytest.exe test
+=============================================== test session starts ================================================
+platform win32 -- Python 3.10.22, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\cleve\MAXIMOVTPIISRSII\rating
+configfile: pytest.ini
+collected 6 items
+
+test\test_CalcRating.py ..                                                                                    [ 33%]
+test\test_TextDataReader.py .                                                                                 [ 50%]
+test\test_XmlDataReader.py .                                                                                  [ 66%]
+test\test_main.py ..                                                                                          [100%]
+
+================================================ 6 passed in 0.09s =================================================
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> python -m src.main -p .\data\data.txt
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\tplab1maximov-env\lib\runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "C:\ProgramData\anaconda3\envs\tplab1maximov-env\lib\runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "C:\Users\cleve\MAXIMOVTPIISRSII\rating\src\main.py", line 38, in <module>
+    main()
+  File "C:\Users\cleve\MAXIMOVTPIISRSII\rating\src\main.py", line 30, in main
+    students = reader.read(path)
+  File "C:\Users\cleve\MAXIMOVTPIISRSII\rating\src\TextDataReader.py", line 13, in read
+    with open(path, encoding='utf-8') as file:
+FileNotFoundError: [Errno 2] No such file or directory: '.\\data\\data.txt'
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> python -m src.main -p .\data\data.xml
+Students:  {'Иванов Иван Иванович': [('математика', 67), ('литература', 100), ('программирование', 91)], 'Петров Петр Петрович': [('математика', 78), ('химия', 87), ('социология', 61)]}
+Rating:  {'Иванов Иван Иванович': 86.0, 'Петров Петр Петрович': 75.33333333333333}
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> pycodestyle.exe src test
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> pytest.exe test
+=============================================== test session starts ================================================
+platform win32 -- Python 3.10.22, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\cleve\MAXIMOVTPIISRSII\rating
+configfile: pytest.ini
+collected 10 items
+
+test\test_CalcRating.py ..                                                                                    [ 20%]
+test\test_GoodStudentsCounter.py ....                                                                         [ 60%]
+test\test_TextDataReader.py .                                                                                 [ 70%]
+test\test_XmlDataReader.py .                                                                                  [ 80%]
+test\test_main.py ..                                                                                          [100%]
+
+================================================ 10 passed in 0.10s ================================================
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating> python -m src.main -p .\data\data3.xml
+Students:  {'Васильев Артем Николаевич': [('математика', 76), ('программирование', 89), ('физика', 94)], 'Морозов Кирилл Павлович': [('русский язык', 85), ('литература', 92), ('история', 78)], 'Новиков Егор Александрович': [('химия', 100), ('биология', 96), ('география', 81)]}
+Rating:  {'Васильев Артем Николаевич': 86.33333333333333, 'Морозов Кирилл Павлович': 85.0, 'Новиков Егор Александрович': 92.33333333333333}
+Количество студентов-хорошистов: 3
+(tplab1maximov-env) PS C:\Users\cleve\MAXIMOVTPIISRSII\rating>
