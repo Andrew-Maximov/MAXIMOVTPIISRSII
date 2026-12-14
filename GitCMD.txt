@@ -1,0 +1,168 @@
+
+C:\Users\cleve>cd C:\Users\cleve\MAXIMOVTPIISRSII\rating
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git init
+Initialized empty Git repository in C:/Users/cleve/MAXIMOVTPIISRSII/rating/.git/
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git config --global user.email "cleversparrow21@gmail.com"
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git config --global user.name "Andrew-Maximov"
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git add all
+fatal: pathspec 'all' did not match any files
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .github/
+        AnacondaPowerShellPrompt.txt
+        README.md
+        UML.PNG
+        data/
+        pytest.ini
+        requirements.txt
+        src/
+        test/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git add .github/
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git add AnacondaPowerShellPrompt.txt
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git add README.md
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git add UML.PNG
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git add data/
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git add pytest.ini
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git add requirements.txt
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git add src/
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git add test/
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   .github/workflows/github-actions-testing.yml
+        new file:   AnacondaPowerShellPrompt.txt
+        new file:   README.md
+        new file:   UML.PNG
+        new file:   data/data.txt
+        new file:   data/data.xml
+        new file:   data/data1.txt
+        new file:   data/data1.xml
+        new file:   data/data2.txt
+        new file:   data/data2.xml
+        new file:   data/data3.txt
+        new file:   data/data3.xml
+        new file:   pytest.ini
+        new file:   requirements.txt
+        new file:   src/CalcRating.py
+        new file:   src/DataReader.py
+        new file:   src/GoodStudentsCounter.py
+        new file:   src/TextDataReader.py
+        new file:   src/Types.py
+        new file:   src/XmlDataReader.py
+        new file:   src/__init__.py
+        new file:   src/__pycache__/CalcRating.cpython-310.pyc
+        new file:   src/__pycache__/DataReader.cpython-310.pyc
+        new file:   src/__pycache__/GoodStudentsCounter.cpython-310.pyc
+        new file:   src/__pycache__/TextDataReader.cpython-310.pyc
+        new file:   src/__pycache__/Types.cpython-310.pyc
+        new file:   src/__pycache__/XmlDataReader.cpython-310.pyc
+        new file:   src/__pycache__/__init__.cpython-310.pyc
+        new file:   src/__pycache__/main.cpython-310.pyc
+        new file:   src/main.py
+        new file:   test/__pycache__/test_CalcRating.cpython-310-pytest-9.2.0.pyc
+        new file:   test/__pycache__/test_GoodStudentsCounter.cpython-310-pytest-9.2.0.pyc
+        new file:   test/__pycache__/test_TextDataReader.cpython-310-pytest-9.2.0.pyc
+        new file:   test/__pycache__/test_XmlDataReader.cpython-310-pytest-9.2.0.pyc
+        new file:   test/__pycache__/test_main.cpython-310-pytest-9.2.0.pyc
+        new file:   test/test_CalcRating.py
+        new file:   test/test_GoodStudentsCounter.py
+        new file:   test/test_TextDataReader.py
+        new file:   test/test_XmlDataReader.py
+        new file:   test/test_main.py
+
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git commit -m "My first commit"
+[master (root-commit) 8023608] My first commit
+ 40 files changed, 1024 insertions(+)
+ create mode 100644 .github/workflows/github-actions-testing.yml
+ create mode 100644 AnacondaPowerShellPrompt.txt
+ create mode 100644 README.md
+ create mode 100644 UML.PNG
+ create mode 100644 data/data.txt
+ create mode 100644 data/data.xml
+ create mode 100644 data/data1.txt
+ create mode 100644 data/data1.xml
+ create mode 100644 data/data2.txt
+ create mode 100644 data/data2.xml
+ create mode 100644 data/data3.txt
+ create mode 100644 data/data3.xml
+ create mode 100644 pytest.ini
+ create mode 100644 requirements.txt
+ create mode 100644 src/CalcRating.py
+ create mode 100644 src/DataReader.py
+ create mode 100644 src/GoodStudentsCounter.py
+ create mode 100644 src/TextDataReader.py
+ create mode 100644 src/Types.py
+ create mode 100644 src/XmlDataReader.py
+ create mode 100644 src/__init__.py
+ create mode 100644 src/__pycache__/CalcRating.cpython-310.pyc
+ create mode 100644 src/__pycache__/DataReader.cpython-310.pyc
+ create mode 100644 src/__pycache__/GoodStudentsCounter.cpython-310.pyc
+ create mode 100644 src/__pycache__/TextDataReader.cpython-310.pyc
+ create mode 100644 src/__pycache__/Types.cpython-310.pyc
+ create mode 100644 src/__pycache__/XmlDataReader.cpython-310.pyc
+ create mode 100644 src/__pycache__/__init__.cpython-310.pyc
+ create mode 100644 src/__pycache__/main.cpython-310.pyc
+ create mode 100644 src/main.py
+ create mode 100644 test/__pycache__/test_CalcRating.cpython-310-pytest-9.2.0.pyc
+ create mode 100644 test/__pycache__/test_GoodStudentsCounter.cpython-310-pytest-9.2.0.pyc
+ create mode 100644 test/__pycache__/test_TextDataReader.cpython-310-pytest-9.2.0.pyc
+ create mode 100644 test/__pycache__/test_XmlDataReader.cpython-310-pytest-9.2.0.pyc
+ create mode 100644 test/__pycache__/test_main.cpython-310-pytest-9.2.0.pyc
+ create mode 100644 test/test_CalcRating.py
+ create mode 100644 test/test_GoodStudentsCounter.py
+ create mode 100644 test/test_TextDataReader.py
+ create mode 100644 test/test_XmlDataReader.py
+ create mode 100644 test/test_main.py
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git status
+On branch master
+nothing to commit, working tree clean
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git branch -M main
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git status
+On branch main
+nothing to commit, working tree clean
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git remote add origin https://github.com/Andrew-Maximov/MAXIMOVTPIISRSII
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>git push -u origin main
+Enumerating objects: 49, done.
+Counting objects: 100% (49/49), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (45/45), done.
+Writing objects: 100% (49/49), 79.67 KiB | 3.98 MiB/s, done.
+Total 49 (delta 4), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (4/4), done.
+To https://github.com/Andrew-Maximov/MAXIMOVTPIISRSII
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+C:\Users\cleve\MAXIMOVTPIISRSII\rating>
